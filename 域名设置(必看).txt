@@ -1,0 +1,7 @@
+
+将下面hosts信息，配置到系统C:\Windows\System32\drivers\etc\hosts文件中
+
+
+# 保险相关host设置
+127.0.0.1 sf.mgt.itheima.net
+127.0.0.1 sf.app.itheima.net

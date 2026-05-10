@@ -1,0 +1,19 @@
+2024/02/25 18:23:29 [emerg] 19936#18792: host not found in upstream "sf.app.itheima.net:7068" in C:\Users\Administrator\Desktop\bolee-cloud-nginx/conf/nginx.conf:57
+2024/04/23 20:33:00 [notice] 2600#5776: signal process started
+2024/04/25 21:52:35 [notice] 21636#18996: signal process started
+2024/04/26 17:23:33 [notice] 8092#20348: signal process started
+2024/04/29 22:08:28 [notice] 5712#10844: signal process started
+2024/04/30 17:41:43 [notice] 10600#24256: signal process started
+2024/05/06 19:47:17 [notice] 25036#11772: signal process started
+2024/05/06 22:03:05 [notice] 30276#7456: signal process started
+2024/05/08 19:01:15 [notice] 216800#9964: signal process started
+2024/05/09 18:58:13 [notice] 158984#221508: signal process started
+2024/05/11 16:29:12 [notice] 11016#221084: signal process started
+2024/05/11 16:29:53 [notice] 192660#192980: signal process started
+2024/05/11 16:45:56 [notice] 8064#37852: signal process started
+2024/05/11 17:19:29 [notice] 23876#104716: signal process started
+2024/05/11 22:01:10 [notice] 9912#217764: signal process started
+2024/05/13 22:38:04 [notice] 221716#102240: signal process started
+2024/05/14 22:39:59 [notice] 155552#27052: signal process started
+2024/06/18 20:43:33 [emerg] 25968#6360: host not found in upstream "sf.app.itheima.net:7068" in D:\precls\sfbx\workspace\sfbx-cloud-nginx/conf/nginx.conf:57
+2024/06/18 23:29:25 [notice] 35124#20684: signal process started

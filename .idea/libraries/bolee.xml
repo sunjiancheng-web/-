@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="bolee">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/bolee/h5.zip!/" />
+      <root url="jar://$PROJECT_DIR$/bolee/dist(1).zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
